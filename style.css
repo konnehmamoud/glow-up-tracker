@@ -439,3 +439,22 @@ input:focus-visible + .tick { outline: 2px solid var(--color-text); outline-offs
   .rank-steps li:last-child { text-align: left; }
   .brand-kicker { letter-spacing: 0.06em; }
 }
+
+/* ---------- Add to home screen ---------- */
+.install {
+  max-width: 560px; margin: 0 auto var(--space-4);
+  display: grid; gap: var(--space-4);
+  border-color: rgb(242 84 27 / 0.5);
+  background: linear-gradient(180deg, var(--color-primary-tint), rgb(242 84 27 / 0) 65%), var(--color-surface);
+}
+.install-head { display: flex; gap: var(--space-3); align-items: center; }
+.install-badge {
+  flex: none; width: 44px; height: 44px; border-radius: var(--radius-md);
+  background: var(--color-primary); color: var(--color-ink); display: grid; place-items: center;
+}
+.install-badge .ico { width: 1.5rem; height: 1.5rem; }
+.install-title { font-size: var(--text-lg); font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; }
+.install .muted b { color: var(--color-text); }
+.ico-inline { display: inline-block; width: 1.05em; height: 1.05em; vertical-align: -0.17em; margin-inline: 0.1em; }
+.install-actions { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: center; }
+.install-actions .btn-ghost { padding-inline: 0; min-height: 44px; }
