@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>90-Day Glow Up Tracker | The Glow Up Club</title>
+<meta name="description" content="Check your 5 habits, tick today's box and roll for prizes. The free tracker for the 90-Day Glow Up Roadmap.">
+<meta name="theme-color" content="#141414">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="90-Day Glow Up Tracker">
+<meta property="og:description" content="5 habits a day. 90 days. Check the box. Roll for prizes.">
+<meta property="og:type" content="website">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Glow Up">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the tracker</a>
+
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#F2541B"/>
+        <path d="M9 22V10l7 7 7-7v12" fill="none" stroke="#141414" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div class="brand-text">
+        <span class="brand-kicker">The Glow Up Club</span>
+        <h1 class="brand-title">90-Day Tracker</h1>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-help" type="button" aria-label="How to play">
+        <svg class="ico" aria-hidden="true"><use href="#i-help"/></svg>
+      </button>
+      <button class="icon-btn" id="btn-reset" type="button" aria-label="Start over" hidden>
+        <svg class="ico" aria-hidden="true"><use href="#i-reset"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <!-- Welcome: shown until the player starts -->
+  <section class="card welcome" id="welcome" hidden aria-labelledby="welcome-h">
+    <p class="kicker">Free game plan</p>
+    <h2 id="welcome-h" class="welcome-title">5 habits a day. 90 days.<br>Check the box. Roll for prizes.</h2>
+    <ol class="steps" role="list">
+      <li><span class="step-n">1</span><div><b>Do your 5 habits.</b> Tap each one when it's done.</div></li>
+      <li><span class="step-n">2</span><div><b>Did all 5? Roll.</b> Roll a 6 and you win a jackpot star.</div></li>
+      <li><span class="step-n">3</span><div><b>3 stars = 1 prize.</b> Your rank goes up as you check boxes.</div></li>
+    </ol>
+    <button class="btn btn-primary btn-big" id="btn-start" type="button">Start Day 1 today</button>
+    <p class="fineprint" id="save-note"></p>
+  </section>
+
+  <div class="layout" id="game" hidden>
+    <div class="col col-play">
+
+      <!-- Score strip -->
+      <section class="scores" aria-label="Your score">
+        <div class="score"><span class="score-n" id="s-days">0</span><span class="score-l">Days done</span></div>
+        <div class="score"><span class="score-n gold" id="s-stars">0</span><span class="score-l">Stars</span></div>
+        <div class="score"><span class="score-n" id="s-prizes">0</span><span class="score-l">Prizes won</span></div>
+        <div class="score"><span class="score-n" id="s-streak">0</span><span class="score-l">Day streak</span></div>
+      </section>
+
+      <section class="card rank" aria-labelledby="rank-h">
+        <div class="rank-top">
+          <div>
+            <p class="kicker" id="rank-h">My rank</p>
+            <p class="rank-name" id="rank-name">Rookie</p>
+          </div>
+          <p class="rank-next" id="rank-next"></p>
+        </div>
+        <div class="bar" role="progressbar" aria-label="Progress to next rank" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="rank-bar"><span id="rank-fill"></span></div>
+        <ol class="rank-steps" role="list" id="rank-steps"></ol>
+      </section>
+
+      <!-- Today -->
+      <section class="card today" aria-labelledby="today-h">
+        <div class="today-head">
+          <div>
+            <p class="kicker" id="today-step"></p>
+            <h2 id="today-h" class="today-title">Day 1</h2>
+          </div>
+          <div class="daytabs" id="daytabs" role="group" aria-label="Pick a day to fill in" hidden>
+            <button type="button" class="daytab" data-view="yesterday">Yesterday</button>
+            <button type="button" class="daytab" data-view="today">Today</button>
+          </div>
+        </div>
+
+        <p class="notice" id="notice" hidden></p>
+
+        <div class="special" id="special" hidden></div>
+
+        <div class="finish" id="finish" hidden>
+          <p id="finish-text"></p>
+          <button class="btn btn-line" id="btn-again" type="button">Start a new 90 days</button>
+        </div>
+
+        <ul class="habits" role="list" id="habits"></ul>
+
+        <div class="machine" id="machine">
+          <div class="marquee" aria-hidden="true">
+            <span class="bulbs"><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="marquee-text" id="marquee-text">Roll a 6 = jackpot</span>
+            <span class="bulbs"><i></i><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="reel-window" id="reel-window" aria-hidden="true">
+            <div class="reel" id="reel"><span class="cell">?</span></div>
+            <span class="payline"></span>
+          </div>
+          <p class="result" id="result" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary btn-big" id="btn-roll" type="button" disabled>Do all 5 to unlock your roll</button>
+          <button class="btn btn-ghost" id="btn-skip" type="button" hidden>Skip to tomorrow (preview only)</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="col col-board">
+      <!-- 90 boxes -->
+      <section class="card board" aria-labelledby="board-h">
+        <div class="card-head">
+          <h2 id="board-h" class="h2">Your 90 boxes</h2>
+          <p class="card-sub" id="board-sub"></p>
+        </div>
+        <ol class="grid" role="list" id="grid"></ol>
+        <ul class="legend" role="list">
+          <li><span class="key key-done"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Done</li>
+          <li><span class="key key-star"><svg class="ico" aria-hidden="true"><use href="#i-star"/></svg></span>Rolled a 6</li>
+          <li><span class="key key-prize"><svg class="ico" aria-hidden="true"><use href="#i-gift"/></svg></span>Free prize day</li>
+          <li><span class="key key-test"><svg class="ico" aria-hidden="true"><use href="#i-camera"/></svg></span>Photo test day</li>
+        </ul>
+      </section>
+
+      <!-- Prizes -->
+      <section class="card prizes" aria-labelledby="prizes-h">
+        <div class="card-head">
+          <h2 id="prizes-h" class="h2">Prizes</h2>
+          <p class="card-sub">3 stars = 1 prize</p>
+        </div>
+        <div class="starmeter" id="starmeter" aria-hidden="true"></div>
+        <p class="prize-msg" id="prize-msg"></p>
+        <button class="btn btn-gold" id="btn-pick" type="button" hidden>Pick your prize</button>
+        <ul class="won" role="list" id="won"></ul>
+      </section>
+
+      <!-- Sunday check-in -->
+      <section class="card checkin" aria-labelledby="checkin-h">
+        <div class="card-head">
+          <h2 id="checkin-h" class="h2">Sunday check-in</h2>
+          <p class="card-sub" id="checkin-sub">Week 1</p>
+        </div>
+        <p class="muted">Same spot, same light, same time of day. Then write your numbers.</p>
+        <form id="checkin-form" class="form" novalidate>
+          <label class="check-row">
+            <input type="checkbox" id="ci-photo">
+            <span class="tick" aria-hidden="true"><svg class="ico"><use href="#i-check"/></svg></span>
+            <span>I took my photo</span>
+          </label>
+          <div class="fields">
+            <label class="field"><span>Weight</span><input type="text" id="ci-weight" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="182"></label>
+            <label class="field"><span>Waist</span><input type="text" id="ci-waist" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="34"></label>
+          </div>
+          <label class="field"><span>A lift I beat</span><input type="text" id="ci-lift" autocomplete="off" maxlength="60" placeholder="Bench: 135 for 8"></label>
+          <button class="btn btn-line" type="submit" id="ci-save">Save this week</button>
+        </form>
+      </section>
+
+      <!-- Share -->
+      <section class="card share" aria-labelledby="share-h">
+        <div class="card-head">
+          <h2 id="share-h" class="h2">Share my week</h2>
+        </div>
+        <p class="muted">Copy your score, then paste it in Daily Check-ins.</p>
+        <pre class="sharebox" id="sharebox" tabindex="0" aria-label="Your check-in post"></pre>
+        <div class="share-actions">
+          <button class="btn btn-primary" id="btn-share" type="button"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy my week</span></button>
+          <a class="btn btn-line" href="https://www.skool.com/the-glow-up-club-2287" target="_blank" rel="noopener noreferrer">Open the club</a>
+        </div>
+      </section>
+
+      <!-- The road -->
+      <section class="card road" aria-labelledby="road-h">
+        <div class="card-head">
+          <h2 id="road-h" class="h2">The road</h2>
+          <p class="card-sub">One step at a time</p>
+        </div>
+        <ol class="roadlist" role="list" id="roadlist"></ol>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="foot wrap">
+  <p><b>Doing it alone is hard.</b> Group 1 of The Glow Up Club starts January 5, 2027. 20 spots, $37 a month.</p>
+  <p><a href="https://glow-up-club.kit.com/0cbe83cf2e" target="_blank" rel="noopener noreferrer">Get on the waitlist</a></p>
+  <p class="fineprint">General fitness and grooming tips, not medical advice. Talk to a doctor before you start a new diet or workout plan.</p>
+</footer>
+
+<!-- Prize picker -->
+<dialog class="dlg" id="dlg-prize" aria-labelledby="dlg-prize-h">
+  <div class="dlg-in">
+    <button class="icon-btn dlg-x" type="button" data-close aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="kicker gold">You won</p>
+    <h2 id="dlg-prize-h" class="h2">Pick your prize</h2>
+    <ul class="prizelist" role="list" id="prizelist"></ul>
+  </div>
+</dialog>
+
+<!-- How to play -->
+<dialog class="dlg" id="dlg-help" aria-labelledby="dlg-help-h">
+  <div class="dlg-in">
+    <button class="icon-btn dlg-x" type="button" data-close aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 id="dlg-help-h" class="h2">How to play</h2>
+    <ol class="steps" role="list">
+      <li><span class="step-n">1</span><div><b>Do your 5 habits</b> every day. On a rest day, the workout counts as done.</div></li>
+      <li><span class="step-n">2</span><div><b>Did all 5?</b> That's a perfect day. Your box gets checked and you roll.</div></li>
+      <li><span class="step-n">3</span><div><b>Roll a 6</b> and you win a jackpot star. 3 stars = 1 prize.</div></li>
+      <li><span class="step-n">4</span><div><b>Gold boxes</b> (Days 7, 14, 21 and 60) are free prizes. No roll needed.</div></li>
+      <li><span class="step-n">5</span><div><b>Orange boxes</b> (Days 30 and 90) are photo test days.</div></li>
+    </ol>
+    <h3 class="h3">Only 3 rules</h3>
+    <ol class="rules">
+      <li>Don't skip ahead.</li>
+      <li>Don't switch your plan halfway.</li>
+      <li>Only compare yourself to your own Day 1 photo.</li>
+    </ol>
+    <p class="muted">Missed a day? That's okay. Just don't miss two in a row. You can still fill in yesterday until midnight tonight.</p>
+    <p class="fineprint" id="help-save"></p>
+    <button class="btn btn-primary" type="button" data-close>Got it</button>
+  </div>
+</dialog>
+
+<!-- Start over -->
+<dialog class="dlg" id="dlg-reset" aria-labelledby="dlg-reset-h">
+  <div class="dlg-in">
+    <h2 id="dlg-reset-h" class="h2">Start over?</h2>
+    <p class="muted">This wipes your boxes, stars and prizes and puts you back on Day 1. You can't undo it.</p>
+    <div class="dlg-actions">
+      <button class="btn btn-line" type="button" data-close>Keep my progress</button>
+      <button class="btn btn-danger" type="button" id="btn-reset-yes">Wipe it and start over</button>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
